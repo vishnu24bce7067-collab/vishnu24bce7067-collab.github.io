@@ -140,6 +140,33 @@
     .card h3 { margin-bottom: 0.5rem; color: var(--text); }
     .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
     .card a { color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+    .contact-item {
+      background: var(--surface);
+      padding: 1.25rem 1.5rem;
+      border-radius: 12px;
+    }
+    .contact-item span {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    .contact-item a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      word-break: break-word;
+    }
+    .contact-item a:hover { text-decoration: underline; }
     footer {
       text-align: center;
       padding: 2.5rem 1.5rem;
@@ -170,7 +197,7 @@
         <p>
           3rd Year B.Tech Computer Science &amp; Engineering student at VIT-AP University, focused on DevOps, Data Analytics, and Financial Investment Banking.
         </p>
-        <a href="#education" class="btn">Explore My Profile</a>
+        <a href="#contact" class="btn">Contact Me</a>
       </div>
     </div>
   </header>
@@ -231,27 +258,40 @@
       <div class="card">
         <h3>Docker Containerization Case Study</h3>
         <p>Designed architecture and workflows for deploying scalable cloud applications using Docker containers.</p>
-        <a href="https://github.com/vishnutejatalluri66-gif" target="_blank">View on GitHub &rarr;</a>
+        <a href="https://github.com/vishnu24bce7067-collab" target="_blank">View on GitHub &rarr;</a>
       </div>
       <div class="card">
         <h3>Data Analytics &amp; Visualization</h3>
         <p>Exploratory data analysis, SQL querying, and interactive dashboard reporting for business metrics.</p>
-        <a href="https://github.com/vishnutejatalluri66-gif" target="_blank">View on GitHub &rarr;</a>
+        <a href="https://github.com/vishnu24bce7067-collab" target="_blank">View on GitHub &rarr;</a>
       </div>
       <div class="card">
         <h3>Financial &amp; Equity Analysis</h3>
         <p>Applied financial ratio evaluation, market research, and valuation fundamentals across sectors.</p>
-        <a href="https://github.com/vishnutejatalluri66-gif" target="_blank">View on GitHub &rarr;</a>
+        <a href="https://github.com/vishnu24bce7067-collab" target="_blank">View on GitHub &rarr;</a>
       </div>
     </div>
   </section>
 
   <section id="contact">
     <h2>Get In Touch</h2>
-    <p style="color: var(--muted); margin-bottom: 1rem;">
+    <p style="color: var(--muted);">
       Open to internships and collaborations in DevOps, Data Analytics, and Finance.
     </p>
-    <a href="https://github.com/vishnutejatalluri66-gif" target="_blank" class="btn">GitHub Profile</a>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <span>Email</span>
+        <a href="mailto:vishnutejatalluri66@gmail.com">vishnutejatalluri66@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <span>Phone / WhatsApp</span>
+        <a href="tel:+917075236888">+91 70752 36888</a>
+      </div>
+      <div class="contact-item">
+        <span>GitHub</span>
+        <a href="https://github.com/vishnu24bce7067-collab" target="_blank">github.com/vishnu24bce7067-collab</a>
+      </div>
+    </div>
   </section>
 
   <footer>
