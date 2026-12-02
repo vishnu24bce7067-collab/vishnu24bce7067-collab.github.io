@@ -1,3 +1,262 @@
 <!DOCTYPE html>
-<h1>Hello, World!</h1>
-<p>My GitHub Pages site is live.</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishnu Teja Talluri | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 2rem;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    nav .logo { font-weight: 700; font-size: 1.25rem; color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--text); }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+    }
+    .profile-pic {
+      width: 165px;
+      height: 165px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      background-color: var(--surface);
+      flex-shrink: 0;
+    }
+    .hero-text { flex: 1; min-width: 260px; }
+    .hero h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 0.75rem; }
+    .hero span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      padding: 0.7rem 1.4rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--accent-hover); color: #fff; }
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+    h2 {
+      font-size: 1.65rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--surface);
+      padding-bottom: 0.5rem;
+    }
+    .edu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .edu-card {
+      background: var(--surface);
+      padding: 1.35rem 1.5rem;
+      border-radius: 12px;
+      border-left: 4px solid var(--accent);
+    }
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+    .edu-header h3 { font-size: 1.15rem; color: var(--text); }
+    .edu-score {
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .edu-sub { color: var(--muted); font-size: 0.95rem; }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .skill-tag {
+      background: var(--surface);
+      color: var(--accent);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      padding: 1.5rem;
+      border-radius: 12px;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card h3 { margin-bottom: 0.5rem; color: var(--text); }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .card a { color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--surface);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">VTT.</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Interests &amp; Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <img src="profile.jpg" alt="Vishnu Teja Talluri" class="profile-pic" />
+      <div class="hero-text">
+        <h1>Hi, I'm <span>Vishnu Teja Talluri</span>.</h1>
+        <p>
+          3rd Year B.Tech Computer Science &amp; Engineering student at VIT-AP University, focused on DevOps, Data Analytics, and Financial Investment Banking.
+        </p>
+        <a href="#education" class="btn">Explore My Profile</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="color: var(--muted);">
+      I am a pre-final year Computer Science undergraduate combining technical engineering with financial acumen. My core interests span automating cloud infrastructure with DevOps, uncovering insights through Data Analytics, and analyzing markets in Financial Investment Banking.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu-list">
+      <div class="edu-card">
+        <div class="edu-header">
+          <h3>Vellore Institute of Technology (VIT-AP)</h3>
+          <span class="edu-score">CGPA: 8.28</span>
+        </div>
+        <p class="edu-sub">B.Tech in Computer Science and Engineering &bull; Pursuing 3rd Year (6th Semester)</p>
+      </div>
+
+      <div class="edu-card">
+        <div class="edu-header">
+          <h3>Dr. KKR's Happy Valley School</h3>
+          <span class="edu-score">89%</span>
+        </div>
+        <p class="edu-sub">Class 12th (Intermediate / Senior Secondary)</p>
+      </div>
+
+      <div class="edu-card">
+        <div class="edu-header">
+          <h3>Dr. KKR's Happy Valley School</h3>
+          <span class="edu-score">90.8%</span>
+        </div>
+        <p class="edu-sub">Class 10th (Secondary School)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Interests &amp; Skills</h2>
+    <div class="skills">
+      <span class="skill-tag">DevOps &amp; Cloud</span>
+      <span class="skill-tag">Data Analytics</span>
+      <span class="skill-tag">Financial Investment Banking</span>
+      <span class="skill-tag">Docker &amp; VirtualBox</span>
+      <span class="skill-tag">Linux (Ubuntu)</span>
+      <span class="skill-tag">Python &amp; SQL</span>
+      <span class="skill-tag">Excel &amp; Financial Modeling</span>
+      <span class="skill-tag">Git &amp; GitHub</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects &amp; Case Studies</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Docker Containerization Case Study</h3>
+        <p>Designed architecture and workflows for deploying scalable cloud applications using Docker containers.</p>
+        <a href="https://github.com/vishnutejatalluri66-gif" target="_blank">View on GitHub &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Data Analytics &amp; Visualization</h3>
+        <p>Exploratory data analysis, SQL querying, and interactive dashboard reporting for business metrics.</p>
+        <a href="https://github.com/vishnutejatalluri66-gif" target="_blank">View on GitHub &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Financial &amp; Equity Analysis</h3>
+        <p>Applied financial ratio evaluation, market research, and valuation fundamentals across sectors.</p>
+        <a href="https://github.com/vishnutejatalluri66-gif" target="_blank">View on GitHub &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Get In Touch</h2>
+    <p style="color: var(--muted); margin-bottom: 1rem;">
+      Open to internships and collaborations in DevOps, Data Analytics, and Finance.
+    </p>
+    <a href="https://github.com/vishnutejatalluri66-gif" target="_blank" class="btn">GitHub Profile</a>
+  </section>
+
+  <footer>
+    &copy; 2026 Vishnu Teja Talluri. Built &amp; hosted on GitHub Pages.
+  </footer>
+
+</body>
+</html>
